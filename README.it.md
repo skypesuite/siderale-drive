@@ -10,7 +10,7 @@
 
 `v1.1.0` · Windows 10/11 (64 bit) · codice sorgente MIT · progetto personale e sperimentale
 
-**English:** [README in english](README.md) · **Manuale utente:** [Italiano](docs/MANUALE_IT.md) · [English](docs/MANUAL_EN.md)
+▶️ **Video:** [guarda la presentazione su YouTube](https://youtu.be/NFIrrzzNXeQ) · **English:** [README in english](README.md) · **Manuale utente:** [Italiano](docs/MANUALE_IT.md) · [English](docs/MANUAL_EN.md)
 
 > Siderale Drive usa l'API ufficiale di Telegram ed è un progetto indipendente. **Non è affiliato, approvato o associato a Telegram.**
 
@@ -260,7 +260,7 @@ Storia del progetto e decisioni: [docs/COME_E_STATO_COSTRUITO.md](docs/COME_E_ST
 | Link / documento | Contenuto |
 | --- | --- |
 | Repository GitHub | [github.com/skypesuite/siderale-drive](https://github.com/skypesuite/siderale-drive) |
-| Canale YouTube | Video di presentazione — link aggiunto dopo la pubblicazione su YouTube |
+| Canale YouTube | [Video di presentazione su YouTube](https://youtu.be/NFIrrzzNXeQ) |
 | [docs/MANUALE_IT.md](docs/MANUALE_IT.md) | Manuale utente italiano, passo per passo |
 | [docs/MANUAL_EN.md](docs/MANUAL_EN.md) | Manuale utente in inglese, passo per passo |
 | [docs/INSTALL_GUIDE.md](docs/INSTALL_GUIDE.md) | Guida a installazione / aggiornamento / disinstallazione / portable (IT/EN) |
