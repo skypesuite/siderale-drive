@@ -31,8 +31,11 @@ keywords:
   - privacy
   - personal cloud
   - clean room
-# The Zenodo DOI will be added after the 1.1.0 archive is published, for example:
-# identifiers:
-#   - type: doi
-#     value: "10.5281/zenodo.<RECORD>"
-#     description: "Zenodo DOI of the 1.1.0 release"
+doi: "10.5281/zenodo.24783369"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24783369"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24783370"
+    description: "Zenodo DOI of the 1.1.0 release"

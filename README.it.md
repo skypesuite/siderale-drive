@@ -6,6 +6,8 @@
 
 **Una normale unità di Windows (lettera predefinita `S:`) i cui file vivono dentro i tuoi canali Telegram privati.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24783369.svg)](https://doi.org/10.5281/zenodo.24783369)
+
 `v1.1.0` · Windows 10/11 (64 bit) · codice sorgente MIT · progetto personale e sperimentale
 
 **English:** [README in english](README.md) · **Manuale utente:** [Italiano](docs/MANUALE_IT.md) · [English](docs/MANUAL_EN.md)
@@ -248,7 +250,8 @@ Se usi o citi Siderale Drive, per favore cita così:
 
 - citazione leggibile da macchina: [CITATION.cff](CITATION.cff);
 - metadati Zenodo: [.zenodo.json](.zenodo.json);
-- archivio della release: DOI Zenodo `10.5281/zenodo.<RECORD>` *(segnaposto: il DOI viene assegnato quando viene pubblicato l'archivio 1.1.0)*.
+- DOI Zenodo (tutte le versioni): [10.5281/zenodo.24783369](https://doi.org/10.5281/zenodo.24783369) · versione 1.1.0: [10.5281/zenodo.24783370](https://doi.org/10.5281/zenodo.24783370);
+- Software Heritage: archivio permanente del codice sorgente ([archive.softwareheritage.org](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/skypesuite/siderale-drive)).
 
 Storia del progetto e decisioni: [docs/COME_E_STATO_COSTRUITO.md](docs/COME_E_STATO_COSTRUITO.md).
 

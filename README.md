@@ -6,6 +6,8 @@
 
 **A normal Windows drive letter (default `S:`) whose files live inside your own private Telegram channels.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24783369.svg)](https://doi.org/10.5281/zenodo.24783369)
+
 `v1.1.0` · Windows 10/11 (64-bit) · source code MIT · personal, experimental project
 
 **Italiano:** [README italiano](README.it.md) · **User manual:** [Italiano](docs/MANUALE_IT.md) · [English](docs/MANUAL_EN.md)
@@ -248,7 +250,8 @@ If you use or mention Siderale Drive, please cite it:
 
 - machine-readable citation: [CITATION.cff](CITATION.cff);
 - Zenodo metadata: [.zenodo.json](.zenodo.json);
-- release archive: Zenodo DOI `10.5281/zenodo.<RECORD>` *(placeholder: the DOI is assigned when the 1.1.0 archive is published)*.
+- Zenodo DOI (all versions): [10.5281/zenodo.24783369](https://doi.org/10.5281/zenodo.24783369) · version 1.1.0: [10.5281/zenodo.24783370](https://doi.org/10.5281/zenodo.24783370);
+- Software Heritage: permanent archive of the source code ([archive.softwareheritage.org](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/skypesuite/siderale-drive)).
 
 Project history and decisions: [docs/COME_E_STATO_COSTRUITO.md](docs/COME_E_STATO_COSTRUITO.md).
 
