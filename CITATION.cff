@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use or mention Siderale Drive in your work, please cite it as below."
+type: software
+title: "Siderale Drive"
+abstract: >-
+  Siderale Drive is a personal, experimental Windows application that mounts a
+  real drive letter (default S:) backed by the user's own private Telegram
+  channels. Files are split into 16 MiB Telegram documents, reassembled
+  transparently, indexed locally and in the drive channel for multi-PC use, and
+  optionally encrypted on the client with AES-256-GCM before upload. It includes
+  QR/phone sign-in through the official Telegram API, a mount stack built on a
+  loopback WebDAV server, rclone and WinFsp, complete deletion with pending
+  retries, anonymous logs and tombstones, and an optional recovery key. It is
+  not affiliated with Telegram and is provided without warranty of any kind.
+authors:
+  - family-names: Ballarin
+    given-names: Ismaele
+    affiliation: "Independent"
+version: 1.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/skypesuite/siderale-drive"
+url: "https://github.com/skypesuite/siderale-drive"
+keywords:
+  - Windows
+  - Telegram
+  - drive letter
+  - storage
+  - Electron
+  - encryption
+  - privacy
+  - personal cloud
+  - clean room
+# The Zenodo DOI will be added after the 1.1.0 archive is published, for example:
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.<RECORD>"
+#     description: "Zenodo DOI of the 1.1.0 release"

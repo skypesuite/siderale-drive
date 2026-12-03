@@ -1,0 +1,50 @@
+{
+  "name": "siderale-drive",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Siderale Drive - a personal, experimental Windows drive backed by private Telegram channels.",
+  "productName": "Siderale Drive",
+  "author": {
+    "name": "Ismaele Ballarin"
+  },
+  "license": "MIT",
+  "main": "dist/main/index.cjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:renderer": "node scripts/build.mjs --only=renderer",
+    "start": "node scripts/start.mjs",
+    "demo": "node scripts/start.mjs --demo",
+    "typecheck": "node scripts/typecheck.mjs",
+    "test": "node scripts/test.mjs",
+    "test:unit": "node scripts/test.mjs --unit",
+    "test:e2e": "node scripts/test.mjs --e2e",
+    "shot": "node scripts/shots.mjs",
+    "pack": "node scripts/build.mjs && electron-builder --win --x64 --config electron-builder.yml",
+    "pack:dir": "node scripts/build.mjs && electron-builder --win --x64 --dir --config electron-builder.yml",
+    "dist": "node scripts/build.mjs && electron-builder --win --x64 --config electron-builder.yml --publish never",
+    "hashes": "node scripts/hashes.mjs",
+    "verify": "node scripts/verify-all.mjs",
+    "test:mount": "node scripts/test-mount.mjs",
+    "test:telegram-dc": "node scripts/test-telegram-dc.mjs",
+    "test:logout-ui": "node scripts/test-logout-ui.mjs"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4",
+    "telegram": "2.26.22"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3"
+  }
+}

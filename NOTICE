@@ -1,0 +1,104 @@
+# NOTICE
+
+**Siderale Drive** — © 2026 Ismaele Ballarin.
+
+This product includes software developed by Ismaele Ballarin and third-party
+components listed below. This NOTICE summarises the licensing of the project and
+must be read together with the full texts in the repository.
+
+---
+
+## 1. Project
+
+- **Name:** Siderale Drive
+- **Author and copyright holder:** Ismaele Ballarin — [github.com/skypesuite](https://github.com/skypesuite)
+- **Project created:** 2026-12-01 (first public version 1.0.0); this release is
+  1.1.0 (2026-12-03).
+- **Origin:** independent, clean-room personal project. It was written from the
+  public Telegram API documentation and the third-party libraries listed below;
+  no source code was copied from other Telegram-drive projects.
+
+## 2. Source code license
+
+The source code of Siderale Drive is released under the **MIT License**; the
+full text is in [LICENSE](LICENSE). The MIT copyright and permission notice must
+be preserved in all copies or substantial portions of the software.
+
+## 3. Brand exception
+
+The MIT license applies to the **source code only**. The following are
+**Copyright (c) 2026 Ismaele Ballarin, All Rights Reserved**, and are **not**
+licensed under the MIT license:
+
+- the product name **"Siderale Drive"**;
+- the logo, the application icon and the tray icon, and every graphic asset
+  under `assets/brand`;
+- the screenshots and presentation images under `docs/screenshots`, including
+  the GitHub cover image;
+- the visual identity of the application (name, logo, colour scheme and
+  distinctive graphic elements).
+
+Forks and modified distributions must rebrand as described in
+[TRADEMARK.md](TRADEMARK.md).
+
+## 4. Third-party components
+
+Third-party components keep their own licenses and copyrights. The complete
+list, versions, copyrights and license texts are in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). In summary:
+
+| Component | Copyright / license |
+| --- | --- |
+| Electron, Chromium, Node.js | Electron contributors, GitHub Inc., Chromium/Node.js contributors — MIT and other permissive licenses |
+| React, React DOM | Meta Platforms, Inc. and contributors — MIT |
+| GramJS (`telegram`) | Copyright (c) 2019 GramJS — MIT |
+| qrcode | soldair / node-qrcode contributors — MIT |
+| rclone (bundled `rclone.exe`) | Copyright (C) Nick Craig-Wood and contributors — MIT |
+| WinFsp (bundled official MSI) | Copyright (C) Bill Zissimopoulos — GPLv3 with a special FLOSS exception; distributed as the unmodified official installer and **not linked** into Siderale Drive |
+| AES/IGE/CTR primitives (`vendor/aes-ige`) | Original implementation by Ismaele Ballarin — MIT. It replaces the GPL-licensed upstream package previously pulled in transitively by GramJS; the production dependency tree contains no GPL/AGPL code. |
+
+The WinFsp notice required by its FLOSS exception is reproduced in the user
+documentation, the application's About screen and THIRD-PARTY-NOTICES.md:
+
+> WinFsp - Windows File System Proxy, Copyright (C) Bill Zissimopoulos —
+> <https://github.com/winfsp/winfsp>. WinFsp is licensed under GPLv3 with a
+> special exception for FLOSS software. The official, unmodified WinFsp installer
+> is redistributed with this application under that exception.
+
+## 5. AI assistance
+
+Siderale Drive was developed with the assistance of AI tools, under the
+author's supervision and responsibility:
+
+- **Claude** — technical supervisor: architecture review, security and
+  documentation review;
+- **DeepSeek** — development and testing assistance: code, automated tests,
+  verification runs and documentation.
+
+The AI tools are not copyright holders and are not affiliated with the project.
+The author is the only person responsible for the code, the tests and the
+published statements. See [AUTHORS](AUTHORS).
+
+## 6. Trademarks
+
+"Telegram" and the Telegram logo are trademarks of their respective owners.
+Siderale Drive is an independent project, **not affiliated with, endorsed by or
+associated with Telegram**; the name is used descriptively to state which
+service and API the application interoperates with. Other product names are
+trademarks of their respective owners.
+
+## 7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 8. Contact
+
+Ismaele Ballarin — [github.com/skypesuite](https://github.com/skypesuite)
+
+Security reports: GitHub private vulnerability reporting — see [SECURITY.md](SECURITY.md).

@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+release/
+out/
+
+# Local secrets - NEVER commit API credentials or sessions
+.env
+.env.local
+.env.*.local
+*.session
+*.session-journal
+src/config/api-credentials.ts
+config/api-credentials.ts
+secrets/
+tools/
+
+# Application data / test artifacts
+artifacts/
+screenshots/
+!docs/screenshots/
+!docs/screenshots/**
+test-results/
+coverage/
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Temporary
+tmp/
+.cache/
+
+# Third-party binaries (restored by scripts/fetch-vendor.mjs with pinned SHA-256)
+vendor/rclone/
+vendor/winfsp/*.msi
+docs/_manual_*.html

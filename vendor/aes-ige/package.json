@@ -1,0 +1,13 @@
+{
+  "name": "@cryptography/aes",
+  "version": "0.1.1",
+  "description": "Siderale Drive MIT replacement for the AES/IGE primitives used by GramJS (original implementation on Node crypto).",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "author": "Ismaele Ballarin",
+  "repository": {
+    "type": "git",
+    "url": "local"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Siderale Drive",
+  "upload_type": "software",
+  "publication_date": "2026-12-03",
+  "version": "1.1.0",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "ita",
+  "creators": [
+    {
+      "name": "Ballarin, Ismaele",
+      "affiliation": "Independent"
+    }
+  ],
+  "description": "Siderale Drive is a personal, experimental Windows application that mounts a real drive letter (default S:) backed by the user's own private Telegram channels. Files are split into 16 MiB Telegram documents, reassembled transparently, indexed locally and in the drive channel for multi-PC use, and optionally encrypted on the client with AES-256-GCM before upload. It includes QR/phone sign-in through the official Telegram API, a mount stack built on a loopback WebDAV server, rclone and WinFsp, complete deletion with pending retries, anonymous logs and tombstones, and an optional recovery key. Source code is MIT licensed; the name, logo and visual assets are all rights reserved. Siderale Drive is not affiliated with, endorsed by or associated with Telegram and is provided without warranty of any kind.",
+  "keywords": [
+    "Windows",
+    "Telegram",
+    "drive letter",
+    "storage",
+    "Electron",
+    "encryption",
+    "privacy",
+    "personal cloud",
+    "clean room"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/skypesuite/siderale-drive",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "https://github.com/skypesuite/siderale-drive/blob/main/README.md",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    }
+  ]
+}

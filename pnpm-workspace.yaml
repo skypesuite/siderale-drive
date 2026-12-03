@@ -1,0 +1,11 @@
+packages:
+  - .
+
+onlyBuiltDependencies:
+  - electron
+  - esbuild
+
+# MIT replacement for the GPL-3.0-or-later AES/IGE primitives pulled in by GramJS.
+# The local implementation lives in vendor/aes-ige and is covered by tests/unit/aes-shim.test.ts.
+overrides:
+  "@cryptography/aes": "file:vendor/aes-ige"

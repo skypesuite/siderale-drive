@@ -1,0 +1,77 @@
+appId: dev.siderale.drive
+productName: Siderale Drive
+copyright: Copyright (c) 2026 Ismaele Ballarin. Brand assets all rights reserved.
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+  - "!**/*.map"
+  - "!**/*.ts"
+  - "!**/*.tsx"
+  - "!dist/tests/**"
+  - "!dist/tests"
+  - "!dist/tests-ui/**"
+  - "!dist/tests-ui"
+npmRebuild: false
+extraResources:
+  - from: vendor/rclone
+    to: rclone
+    filter:
+      - "**/*"
+  - from: vendor/winfsp
+    to: winfsp
+    filter:
+      - "**/*"
+  - from: assets/brand
+    to: brand
+    filter:
+      - "**/*"
+  - from: docs
+    to: docs
+    filter:
+      - "**/*.pdf"
+      - "**/*.md"
+  - from: LICENSE
+    to: docs/LICENSE
+  - from: SECURITY.md
+    to: docs/SECURITY.md
+  - from: THIRD-PARTY-NOTICES.md
+    to: docs/THIRD-PARTY-NOTICES.md
+  - from: TRADEMARK.md
+    to: docs/TRADEMARK.md
+  - from: README.md
+    to: docs/README.md
+  - from: README.it.md
+    to: docs/README.it.md
+  - from: CHANGELOG.md
+    to: docs/CHANGELOG.md
+asar: true
+asarUnpack:
+  - "**/*.node"
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: build/icon.ico
+  requestedExecutionLevel: asInvoker
+  legalTrademarks: Siderale Drive
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Siderale Drive
+  artifactName: Siderale-Drive-Setup-${version}.${ext}
+  uninstallDisplayName: Siderale Drive
+  include: build/installer.nsh
+  deleteAppDataOnUninstall: false
+portable:
+  artifactName: Siderale-Drive-Portable-${version}.${ext}
+  requestExecutionLevel: user
+publish: null
